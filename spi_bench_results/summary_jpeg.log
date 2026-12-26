@@ -1,0 +1,247 @@
+=== BAT DAU BENCHMARK JPEG (Mon Oct 12 03:13:08 PM +07 2026) ===
+
+>>> KICH BAN 1: QUET TAN SO SPI (chunk=4096 B, 100 frames) <<<
+
+[KB1] mode=dma speed=5MHz chunk=4096
+=== SPI BENCHMARK: mode=DMA | speed=5.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 6.79 fps (tong thoi gian 14.73 s)
+Băng thông SPI  : 0.564 MB/s (Hieu suat 94.7% so voi tran 0.596 MB/s)
+Do tre truyen   : Avg=113.57 ms | P95=121.12 ms | Max=121.27 ms
+Tai CPU Pi 4    : Total=1.43% | Kernel(sys+irq)=0.58%
+So ngat (delta) : SPI_IRQ=200 | DMA_IRQ=3380
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_dma_5mhz_c4096.csv
+
+[KB1] mode=cpu speed=5MHz chunk=4096
+=== SPI BENCHMARK: mode=CPU | speed=5.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 5.72 fps (tong thoi gian 17.49 s)
+Băng thông SPI  : 0.437 MB/s (Hieu suat 73.3% so voi tran 0.596 MB/s)
+Do tre truyen   : Avg=146.34 ms | P95=147.20 ms | Max=147.39 ms
+Tai CPU Pi 4    : Total=4.57% | Kernel(sys+irq)=3.82%
+So ngat (delta) : SPI_IRQ=216775 | DMA_IRQ=9
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_cpu_5mhz_c4096.csv
+
+[KB1] mode=dma speed=10MHz chunk=4096
+=== SPI BENCHMARK: mode=DMA | speed=10.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.44 fps (tong thoi gian 8.74 s)
+Băng thông SPI  : 1.082 MB/s (Hieu suat 90.8% so voi tran 1.192 MB/s)
+Do tre truyen   : Avg=58.44 ms | P95=58.74 ms | Max=58.75 ms
+Tai CPU Pi 4    : Total=2.30% | Kernel(sys+irq)=0.86%
+So ngat (delta) : SPI_IRQ=200 | DMA_IRQ=3388
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_dma_10mhz_c4096.csv
+
+[KB1] mode=cpu speed=10MHz chunk=4096
+=== SPI BENCHMARK: mode=CPU | speed=10.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 8.58 fps (tong thoi gian 11.65 s)
+Băng thông SPI  : 0.764 MB/s (Hieu suat 64.1% so voi tran 1.192 MB/s)
+Do tre truyen   : Avg=83.21 ms | P95=83.80 ms | Max=83.83 ms
+Tai CPU Pi 4    : Total=5.98% | Kernel(sys+irq)=4.79%
+So ngat (delta) : SPI_IRQ=217028 | DMA_IRQ=4
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_cpu_10mhz_c4096.csv
+
+[KB1] mode=dma speed=15MHz chunk=4096
+=== SPI BENCHMARK: mode=DMA | speed=15.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.50 fps (tong thoi gian 8.70 s)
+Băng thông SPI  : 1.594 MB/s (Hieu suat 89.1% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=39.06 ms | P95=40.88 ms | Max=40.92 ms
+Tai CPU Pi 4    : Total=2.83% | Kernel(sys+irq)=1.45%
+So ngat (delta) : SPI_IRQ=200 | DMA_IRQ=3252
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_dma_15mhz_c4096.csv
+
+[KB1] mode=cpu speed=15MHz chunk=4096
+=== SPI BENCHMARK: mode=CPU | speed=15.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.46 fps (tong thoi gian 8.73 s)
+Băng thông SPI  : 1.055 MB/s (Hieu suat 59.0% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=58.87 ms | P95=59.42 ms | Max=61.68 ms
+Tai CPU Pi 4    : Total=7.40% | Kernel(sys+irq)=5.96%
+So ngat (delta) : SPI_IRQ=205477 | DMA_IRQ=4
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_cpu_15mhz_c4096.csv
+
+[KB1] mode=dma speed=20MHz chunk=4096
+=== SPI BENCHMARK: mode=DMA | speed=20.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 17.16 fps (tong thoi gian 5.83 s)
+Băng thông SPI  : 2.066 MB/s (Hieu suat 86.6% so voi tran 2.384 MB/s)
+Do tre truyen   : Avg=30.04 ms | P95=30.08 ms | Max=30.09 ms
+Tai CPU Pi 4    : Total=3.50% | Kernel(sys+irq)=1.47%
+So ngat (delta) : SPI_IRQ=159 | DMA_IRQ=3202
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_dma_20mhz_c4096.csv
+
+[KB1] mode=cpu speed=20MHz chunk=4096
+=== SPI BENCHMARK: mode=CPU | speed=20.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.49 fps (tong thoi gian 8.70 s)
+Băng thông SPI  : 1.299 MB/s (Hieu suat 54.5% so voi tran 2.384 MB/s)
+Do tre truyen   : Avg=48.10 ms | P95=51.37 ms | Max=51.43 ms
+Tai CPU Pi 4    : Total=8.26% | Kernel(sys+irq)=6.78%
+So ngat (delta) : SPI_IRQ=204997 | DMA_IRQ=2
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_cpu_20mhz_c4096.csv
+
+[KB1] mode=dma speed=25MHz chunk=4096
+=== SPI BENCHMARK: mode=DMA | speed=25.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 17.25 fps (tong thoi gian 5.80 s)
+Băng thông SPI  : 2.533 MB/s (Hieu suat 85.0% so voi tran 2.980 MB/s)
+Do tre truyen   : Avg=25.46 ms | P95=26.75 ms | Max=28.22 ms
+Tai CPU Pi 4    : Total=4.15% | Kernel(sys+irq)=1.99%
+So ngat (delta) : SPI_IRQ=0 | DMA_IRQ=3436
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_dma_25mhz_c4096.csv
+
+[KB1] mode=cpu speed=25MHz chunk=4096
+=== SPI BENCHMARK: mode=CPU | speed=25.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 15.74 fps (tong thoi gian 6.35 s)
+Băng thông SPI  : 2.048 MB/s (Hieu suat 68.7% so voi tran 2.980 MB/s)
+Do tre truyen   : Avg=28.75 ms | P95=33.21 ms | Max=33.26 ms
+Tai CPU Pi 4    : Total=13.73% | Kernel(sys+irq)=11.94%
+So ngat (delta) : SPI_IRQ=0 | DMA_IRQ=2
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb1_jpeg_cpu_25mhz_c4096.csv
+
+>>> KICH BAN 2: QUET KICH THUOC CHUNK (speed=15 MHz, 100 frames) <<<
+
+[KB2] mode=dma speed=15MHz chunk=512
+=== SPI BENCHMARK: mode=DMA | speed=15.0 MHz | chunk=512 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.49 fps (tong thoi gian 8.71 s)
+Băng thông SPI  : 1.398 MB/s (Hieu suat 78.2% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=50.14 ms | P95=53.66 ms | Max=54.38 ms
+Tai CPU Pi 4    : Total=5.32% | Kernel(sys+irq)=3.58%
+So ngat (delta) : SPI_IRQ=198 | DMA_IRQ=28812
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_dma_15mhz_c512.csv
+
+[KB2] mode=cpu speed=15MHz chunk=512
+=== SPI BENCHMARK: mode=CPU | speed=15.0 MHz | chunk=512 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 8.61 fps (tong thoi gian 11.62 s)
+Băng thông SPI  : 0.999 MB/s (Hieu suat 55.9% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=73.51 ms | P95=76.33 ms | Max=83.14 ms
+Tai CPU Pi 4    : Total=8.39% | Kernel(sys+irq)=6.93%
+So ngat (delta) : SPI_IRQ=241512 | DMA_IRQ=5
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_cpu_15mhz_c512.csv
+
+[KB2] mode=dma speed=15MHz chunk=1024
+=== SPI BENCHMARK: mode=DMA | speed=15.0 MHz | chunk=1024 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.48 fps (tong thoi gian 8.71 s)
+Băng thông SPI  : 1.537 MB/s (Hieu suat 85.9% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=47.40 ms | P95=50.30 ms | Max=51.30 ms
+Tai CPU Pi 4    : Total=4.13% | Kernel(sys+irq)=2.49%
+So ngat (delta) : SPI_IRQ=198 | DMA_IRQ=15024
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_dma_15mhz_c1024.csv
+
+[KB2] mode=cpu speed=15MHz chunk=1024
+=== SPI BENCHMARK: mode=CPU | speed=15.0 MHz | chunk=1024 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 8.61 fps (tong thoi gian 11.61 s)
+Băng thông SPI  : 1.026 MB/s (Hieu suat 57.4% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=66.48 ms | P95=72.23 ms | Max=75.99 ms
+Tai CPU Pi 4    : Total=6.31% | Kernel(sys+irq)=5.09%
+So ngat (delta) : SPI_IRQ=225183 | DMA_IRQ=4
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_cpu_15mhz_c1024.csv
+
+[KB2] mode=dma speed=15MHz chunk=4096
+=== SPI BENCHMARK: mode=DMA | speed=15.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.51 fps (tong thoi gian 8.69 s)
+Băng thông SPI  : 1.591 MB/s (Hieu suat 89.0% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=41.44 ms | P95=43.27 ms | Max=43.28 ms
+Tai CPU Pi 4    : Total=2.92% | Kernel(sys+irq)=1.33%
+So ngat (delta) : SPI_IRQ=199 | DMA_IRQ=3457
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_dma_15mhz_c4096.csv
+
+[KB2] mode=cpu speed=15MHz chunk=4096
+=== SPI BENCHMARK: mode=CPU | speed=15.0 MHz | chunk=4096 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 9.85 fps (tong thoi gian 10.16 s)
+Băng thông SPI  : 1.028 MB/s (Hieu suat 57.5% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=61.12 ms | P95=63.09 ms | Max=63.19 ms
+Tai CPU Pi 4    : Total=6.94% | Kernel(sys+irq)=5.73%
+So ngat (delta) : SPI_IRQ=211763 | DMA_IRQ=4
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_cpu_15mhz_c4096.csv
+
+[KB2] mode=dma speed=15MHz chunk=16384
+=== SPI BENCHMARK: mode=DMA | speed=15.0 MHz | chunk=16384 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.51 fps (tong thoi gian 8.69 s)
+Băng thông SPI  : 1.659 MB/s (Hieu suat 92.8% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=36.49 ms | P95=36.51 ms | Max=36.53 ms
+Tai CPU Pi 4    : Total=2.52% | Kernel(sys+irq)=1.10%
+So ngat (delta) : SPI_IRQ=199 | DMA_IRQ=802
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_dma_15mhz_c16384.csv
+
+[KB2] mode=cpu speed=15MHz chunk=16384
+=== SPI BENCHMARK: mode=CPU | speed=15.0 MHz | chunk=16384 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.45 fps (tong thoi gian 8.73 s)
+Băng thông SPI  : 1.030 MB/s (Hieu suat 57.6% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=58.51 ms | P95=58.91 ms | Max=59.02 ms
+Tai CPU Pi 4    : Total=7.58% | Kernel(sys+irq)=6.20%
+So ngat (delta) : SPI_IRQ=204977 | DMA_IRQ=2
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_cpu_15mhz_c16384.csv
+
+[KB2] mode=dma speed=15MHz chunk=65536
+=== SPI BENCHMARK: mode=DMA | speed=15.0 MHz | chunk=65536 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.51 fps (tong thoi gian 8.69 s)
+Băng thông SPI  : 1.677 MB/s (Hieu suat 93.8% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=36.11 ms | P95=36.17 ms | Max=36.39 ms
+Tai CPU Pi 4    : Total=2.49% | Kernel(sys+irq)=1.10%
+So ngat (delta) : SPI_IRQ=199 | DMA_IRQ=204
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_dma_15mhz_c65536.csv
+
+[KB2] mode=cpu speed=15MHz chunk=65536
+=== SPI BENCHMARK: mode=CPU | speed=15.0 MHz | chunk=65536 B | frames=100 ===
+
+--- KET QUA TONG HOP ---
+Frames hop le   : 100/100 (CRC PASS=100, CRC ERR=0, HDR ERR=0)
+FPS thuc te     : 11.45 fps (tong thoi gian 8.73 s)
+Băng thông SPI  : 1.027 MB/s (Hieu suat 57.5% so voi tran 1.788 MB/s)
+Do tre truyen   : Avg=58.68 ms | P95=59.02 ms | Max=59.25 ms
+Tai CPU Pi 4    : Total=7.42% | Kernel(sys+irq)=5.94%
+So ngat (delta) : SPI_IRQ=204976 | DMA_IRQ=4
+Da luu CSV      : /home/pi/spi_cam_benchmark/results/kb2_jpeg_cpu_15mhz_c65536.csv
+
+=== HOAN TAT KB1 & KB2 (Mon Oct 12 03:16:40 PM +07 2026) ===
